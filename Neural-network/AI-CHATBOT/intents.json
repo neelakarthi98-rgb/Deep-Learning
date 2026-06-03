@@ -1,0 +1,53 @@
+{
+  "intents": [
+    {
+      "tag": "greeting",
+      "patterns": [
+        "Hi",
+        "Hello",
+        "Hey",
+        "Good Morning"
+      ],
+      "responses": [
+        "Hello! How can I assist you today?",
+        "Hi there! Welcome."
+      ]
+    },
+
+    {
+      "tag": "about",
+      "patterns": [
+        "Who are you",
+        "What are you",
+        "Tell me about yourself"
+      ],
+      "responses": [
+        "I am an AI Chatbot powered by NLP and Neural Networks."
+      ]
+    },
+
+    {
+      "tag": "college",
+      "patterns": [
+        "What courses are available",
+        "Tell me courses",
+        "Available courses"
+      ],
+      "responses": [
+        "We offer Data Science, AI, ML, Python and Full Stack Development."
+      ]
+    },
+
+    {
+      "tag": "bye",
+      "patterns": [
+        "Bye",
+        "See you",
+        "Goodbye"
+      ],
+      "responses": [
+        "Goodbye! Have a wonderful day."
+      ]
+    }
+  ]
+}

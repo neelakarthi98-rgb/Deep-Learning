@@ -1,0 +1,84 @@
+body{
+    background: linear-gradient(
+        135deg,
+        #0f172a,
+        #1e293b
+    );
+    min-height:100vh;
+    font-family:'Segoe UI',sans-serif;
+}
+
+.container{
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    min-height:100vh;
+}
+
+.main-card{
+    width:800px;
+    background:white;
+    padding:40px;
+    border-radius:20px;
+    box-shadow:0 15px 40px rgba(0,0,0,0.2);
+}
+
+.title{
+    font-size:38px;
+    font-weight:700;
+    color:#0f172a;
+}
+
+.subtitle{
+    color:#64748b;
+    margin-bottom:30px;
+}
+
+.custom-textarea{
+    border-radius:15px;
+    padding:20px;
+    border:2px solid #e2e8f0;
+}
+
+.custom-textarea:focus{
+    box-shadow:none;
+    border-color:#2563eb;
+}
+
+.detect-btn{
+    width:100%;
+    background:#2563eb;
+    color:white;
+    border:none;
+    border-radius:12px;
+    padding:15px;
+    font-size:18px;
+    font-weight:600;
+}
+
+.detect-btn:hover{
+    background:#1d4ed8;
+    color:white;
+}
+
+.result-card{
+    text-align:center;
+}
+
+.spam-box{
+    background:#fee2e2;
+    color:#dc2626;
+    padding:20px;
+    border-radius:15px;
+    font-size:22px;
+    font-weight:bold;
+}
+
+.safe-box{
+    background:#dcfce7;
+    color:#16a34a;
+    padding:20px;
+    border-radius:15px;
+    font-size:22px;
+    font-weight:bold;
+}
