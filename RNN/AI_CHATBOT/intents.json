@@ -1,0 +1,35 @@
+{
+  "intents": [
+    {
+      "tag": "greeting",
+      "patterns": ["Hi", "Hello", "Hey", "Good Morning"],
+      "responses": ["Hello! How can I help you?", "Hi there!", "Welcome!"]
+    },
+
+    {
+      "tag": "about",
+      "patterns": ["Who are you?", "What can you do?", "Tell me about yourself"],
+      "responses": [
+        "I am an AI Chatbot created using TensorFlow and LSTM.",
+        "I'm your intelligent assistant."
+      ]
+    },
+
+    {
+      "tag": "python",
+      "patterns": ["What is Python?", "Explain Python"],
+      "responses": [
+        "Python is a popular programming language used in AI and Data Science."
+      ]
+    },
+
+    {
+      "tag": "bye",
+      "patterns": ["Bye", "Goodbye", "See you"],
+      "responses": [
+        "Goodbye!",
+        "See you again!"
+      ]
+    }
+  ]
+}

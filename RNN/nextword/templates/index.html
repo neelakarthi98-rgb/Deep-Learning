@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>AI Next Word Predictor</title>
+<link rel="stylesheet" href="{{url_for('static',filename='style.css')}}">
+</head>
+
+<body>
+
+<div class="container">
+
+<h1>🤖 AI Next Word Predictor</h1>
+
+<p>Predict the next word using Deep Learning (LSTM)</p>
+
+<form action="/predict" method="POST">
+
+<input type="text"
+name="sentence"
+placeholder="Example: I love artificial"
+required>
+
+<button type="submit">
+Predict
+</button>
+
+</form>
+
+{% if prediction %}
+
+<div class="result">
+
+<h2>Prediction</h2>
+
+<p>{{prediction}}</p>
+
+</div>
+
+{% endif %}
+
+</div>
+
+</body>
+</html>
