@@ -1,0 +1,7 @@
+BloodPressure,SugarLevel,HeartRate,OxygenLevel,Symptoms,Disease
+120,90,75,98,Fever,Healthy
+140,180,90,95,Fatigue,Diabetes
+150,160,105,93,Chest Pain,Heart Disease
+130,110,80,97,Cough,Healthy
+145,200,100,92,Fatigue,Diabetes
+155,170,110,90,Chest Pain,Heart Disease

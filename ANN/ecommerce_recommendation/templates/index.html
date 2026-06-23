@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>AI E-Commerce Recommendation Engine</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css')}}">
+</head>
+<body>
+
+<div class="container">
+
+<h1>🛒 AI E-Commerce Recommendation Engine</h1>
+
+<form action="/predict" method="POST">
+
+<input type="number" name="search_count"
+placeholder="Search History Count" required>
+
+<input type="number" name="purchase_count"
+placeholder="Purchase History Count" required>
+
+<input type="number" name="cart_items"
+placeholder="Cart Items" required>
+
+<input type="number" name="click_count"
+placeholder="Click Count" required>
+
+<button>Get Recommendation</button>
+
+</form>
+
+{% if recommendation %}
+
+<div class="result">
+
+<h2>🎯 Recommended Product</h2>
+
+<h1>{{recommendation}}</h1>
+
+<h3>Customer Type</h3>
+<p>{{category}}</p>
+
+<h3>Customer Score</h3>
+<p>{{score}}</p>
+
+</div>
+
+{% endif %}
+
+</div>
+
+</body>
+</html>

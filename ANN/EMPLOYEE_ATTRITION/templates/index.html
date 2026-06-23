@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Employee Attrition Prediction</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+<div class="container">
+    <h1>🤖 Employee Attrition Prediction System</h1>
+
+    <form action="/predict" method="POST">
+
+        <label>Age</label>
+        <input type="number" name="age" required>
+
+        <label>Monthly Income</label>
+        <input type="number" name="income" required>
+
+        <label>Years At Company</label>
+        <input type="number" name="years" required>
+
+        <label>Job Satisfaction (1-5)</label>
+        <input type="number" name="satisfaction" min="1" max="5" required>
+
+        <label>Performance Rating</label>
+        <input type="number" name="performance" min="1" max="5" required>
+
+        <label>Over Time</label>
+        <select name="overtime">
+            <option>Yes</option>
+            <option>No</option>
+        </select>
+
+        <label>Department</label>
+        <select name="department">
+            <option>IT</option>
+            <option>HR</option>
+            <option>Sales</option>
+            <option>Finance</option>
+        </select>
+
+        <button type="submit">Predict Attrition</button>
+
+    </form>
+
+</div>
+
+</body>
+</html>

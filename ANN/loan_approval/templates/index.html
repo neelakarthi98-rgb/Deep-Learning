@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>AI Loan Approval System</title>
+<link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+<div class="container">
+
+<h1>🏦 AI Loan Approval System</h1>
+
+<form action="/predict" method="POST">
+
+<input type="number" name="credit" placeholder="Credit Score" required>
+
+<input type="number" name="salary" placeholder="Annual Salary" required>
+
+<input type="number" name="existing" placeholder="Existing Loans" required>
+
+<input type="number" name="age" placeholder="Age" required>
+
+<input type="number" name="amount" placeholder="Loan Amount Required" required>
+
+<button>Predict Loan Approval</button>
+
+</form>
+
+{% if prediction %}
+<div class="result">
+
+<h2 style="color:{{color}}">
+{{prediction}}
+</h2>
+
+<h3>Approval Probability : {{score}}%</h3>
+
+<h3>Risk Score : {{risk}}%</h3>
+
+</div>
+{% endif %}
+
+</div>
+
+</body>
+</html>

@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Student Performance Prediction</title>
+<link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+
+<body>
+
+<div class="container">
+
+<h1>🎓 Student Performance Prediction System</h1>
+
+<form action="/predict" method="POST">
+
+<input type="number" name="attendance" placeholder="Attendance (%)" required>
+
+<input type="number" name="internal" placeholder="Internal Marks" required>
+
+<input type="number" name="assignment" placeholder="Assignment Completion (%)" required>
+
+<input type="number" name="lab" placeholder="Lab Performance (%)" required>
+
+<button>Predict Performance</button>
+
+</form>
+
+</div>
+
+</body>
+</html>

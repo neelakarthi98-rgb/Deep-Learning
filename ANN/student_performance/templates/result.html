@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Prediction Result</title>
+<link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+
+<body>
+
+<div class="container">
+
+<h1>📊 Student Analytics Dashboard</h1>
+
+<div class="card pass">
+<h2>{{result}}</h2>
+</div>
+
+<div class="info">
+
+<p><strong>Prediction Confidence:</strong> {{probability}}%</p>
+
+<p><strong>Rank Prediction:</strong> {{rank}}</p>
+
+<p><strong>Weak Subject Analysis:</strong> {{weak_subject}}</p>
+
+<p><strong>AI Recommendation:</strong> {{recommendation}}</p>
+
+</div>
+
+<a href="/">Predict Another Student</a>
+
+</div>
+
+</body>
+</html>

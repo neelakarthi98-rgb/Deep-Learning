@@ -1,0 +1,44 @@
+body{
+    background: linear-gradient(135deg,#4facfe,#00f2fe);
+    min-height:100vh;
+    font-family: Arial, sans-serif;
+}
+
+.card{
+    border:none;
+    border-radius:20px;
+    box-shadow:0 8px 20px rgba(0,0,0,0.3);
+}
+
+h1{
+    font-weight:bold;
+}
+
+.form-control{
+    border-radius:10px;
+}
+
+.btn-primary{
+    border-radius:10px;
+    font-size:18px;
+    padding:10px;
+}
+
+.result-card{
+    margin-top:80px;
+}
+
+.high{
+    color:red;
+    font-weight:bold;
+}
+
+.medium{
+    color:orange;
+    font-weight:bold;
+}
+
+.low{
+    color:green;
+    font-weight:bold;
+}

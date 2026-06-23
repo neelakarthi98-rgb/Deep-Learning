@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html>
+<head>
+
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+</head>
+<body>
+
+<div class="container">
+
+<div class="card p-5 mt-5">
+
+<h1 class="text-success">
+Prediction Result
+</h1>
+
+<h3>Disease : {{ disease }}</h3>
+<h3>Probability : {{ probability }}%</h3>
+
+{% if risk == "High" %}
+<h3 style="color:red;">Risk Level : {{ risk }}</h3>
+
+{% elif risk == "Medium" %}
+<h3 style="color:orange;">Risk Level : {{ risk }}</h3>
+
+{% else %}
+<h3 style="color:green;">Risk Level : {{ risk }}</h3>
+{% endif %}
+
+</div>
+
+</div>
+
+</body>
+</html>
